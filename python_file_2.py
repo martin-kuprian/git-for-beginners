@@ -1,1 +1,0 @@
-print("This is another Python script - number 2")
