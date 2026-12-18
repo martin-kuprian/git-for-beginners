@@ -8,6 +8,7 @@ def subtract_nums(a, b):
     return a - b
 
 def multiply_nums(a, b):
+    """Returns the product of two numbers."""
     return a * b
 
 def power_nums(a, b):
